@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lilac-start: #a855f7;
+  --color-lilac-end: #ec4899;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-black text-white antialiased;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Custom Scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-white/20 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-white/40;
+}
+
+.lilac-gradient {
+  @apply bg-gradient-to-r from-purple-500 to-pink-500;
+}
+
+.lilac-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-purple-400 to-pink-400;
+}
+
+.glass-panel {
+  @apply bg-black/80 backdrop-blur-md border border-white;
+}
+
+/* Global rounded override */
+.rounded-xl, .rounded-2xl, .rounded-lg, .rounded-md {
+  @apply rounded-3xl;
+}
+
+input, button {
+  @apply rounded-3xl border-none;
+}
+
+/* Remove blue focus rings, use white or purple */
+*:focus {
+  @apply outline-none ring-1 ring-white/20;
+}
