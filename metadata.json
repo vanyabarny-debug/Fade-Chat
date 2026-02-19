@@ -1,5 +1,0 @@
-{
-  "name": "SecChat",
-  "description": "Безопасный P2P мессенджер с групповыми чатами, звонками и обменом файлами. Данные хранятся только локально.",
-  "requestFramePermissions": ["camera", "microphone"]
-}
